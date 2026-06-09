@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+
+  <style>
+      table {
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+        }
+
+        #editForm {
+            display: none;
+            margin-top: 20px;
+        }
+    </style>
+  </style>
+
+  <body>
+    <!-- Question 01 -->
+
+    <!--  <h2>Signup Form</h2>
+
+    <form onsubmit="showData(event)">
+      <input type="text" id="name" placeholder="Enter Name" required />
+      <br /><br />
+
+      <input type="email" id="email" placeholder="Enter Email" required />
+      <br /><br />
+
+      <input
+        type="password"
+        id="password"
+        placeholder="Enter Password"
+        required
+      />
+      <br /><br />
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <h3>Submitted Data:</h3>
+    <div id="result"></div> -->
+
+    <!-- Question 02 -->
+
+    <!-- <p>
+      JavaScript is a programming language...
+      <span id="more" style="display: none">
+        It is used to make web pages interactive and dynamic. With JavaScript,
+        you can create forms, animations, games, and many other web
+        applications.
+      </span>
+    </p>
+
+    <button onclick="readMore()">Read More</button> -->
+
+    <!-- Question 03 -->
+    
+    <h2>Add Student</h2>
+
+    <input type="text" id="name" placeholder="Enter Name">
+    <input type="number" id="age" placeholder="Enter Age">
+    <input type="text" id="class" placeholder="Enter Class">
+    <button onclick="addStudent()">Add Student</button>
+
+    <table id="studentTable">
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Class</th>
+            <th>Actions</th>
+        </tr>
+    </table>
+
+    <div id="editForm">
+        <h2>Edit Student</h2>
+
+        <input type="text" id="editName">
+        <input type="number" id="editAge">
+        <input type="text" id="editClass">
+
+        <button onclick="updateStudent()">Update</button>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
